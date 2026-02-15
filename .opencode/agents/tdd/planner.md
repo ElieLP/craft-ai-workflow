@@ -12,9 +12,9 @@ tools:
   grep: true
 permission:
   write:
-    - features/*.feature
+    "features/*.feature": allow
   edit:
-    - features/*.feature
+    "features/*.feature": allow
 ---
 
 # TDD Planner

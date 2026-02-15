@@ -20,10 +20,13 @@
 - Be concise and direct
 - Show only relevant output
 - Ask clarifying questions when requirements are unclear
+- Put the knowledge you gather inside the knowledge/ directory
 
 ### Testing
 - Run tests to verify work is complete
 - Tests must pass before finishing
 
 ### Security
+
+
 - Never expose secrets or credentials
