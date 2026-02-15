@@ -4,7 +4,7 @@
 
 **Status**: Draft | Reviewed | Final
 **Discovered**: [Date]
-**Facilitator**: Feature Brainstorm Agent
+**Facilitator**: @brainstorm/context-finder
 
 ### Purpose
 [Clear statement of what business capability this context provides]

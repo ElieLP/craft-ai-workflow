@@ -5,7 +5,7 @@
 **Context**: [Bounded Context Name]
 **Status**: Draft | Reviewed | Final
 **Discovered**: [Date]
-**Facilitator**: Feature Brainstorm Agent
+**Facilitator**: @brainstorm/aggregate-designer
 
 ### Purpose
 [What this aggregate represents in the domain]
